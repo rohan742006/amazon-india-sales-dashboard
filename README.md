@@ -42,9 +42,9 @@ An Amazon India seller needs a single view of how the business is performing:how
 
 ## 5. Dashboard preview
 
-overview.png
-category.png
-orders.png
+overview.png,
+category.png,
+orders.png,
 payment.png
 
 ## 6. Key findings
